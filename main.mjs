@@ -119,3 +119,4 @@ if (nc > 32 && (idxs.length === 0 || nc * nrows > idxs.length * 32)) {
   closeSync(fd);
 }
 process.exit(0);
+// Hybrid output: sparse rows ride a comma-run rope, dense rows a preallocated Buffer.
